@@ -16,7 +16,7 @@ concentrations: ["Kubernetes"]
 external_resources:
 - '[Kubernetes](https://kubernetes.io/)'
 - '[Google Borg](https://research.google.com/pubs/pub43438.html)'
-- '[kubelet Definition](https://kubernetes.io/docs/admin/kubelet/)'
+- '[kubelet Definition](https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet/)'
 - '[CNI Spec](https://github.com/containernetworking/cni/blob/master/SPEC.md)'
 deprecated: true
 deprecated_link: 'applications/containers/getting-started-with-kubernetes/'
@@ -96,7 +96,7 @@ Ingress is a smart router to handle traffic for your Kubernetes cluster. As oppo
 
 ### Disable Swap Memory
 
-Linodes come with swap memory enabled by default. [kubelets](https://kubernetes.io/docs/admin/kubelet/) do not support swap memory and will not work if swap is active or even present in your `/etc/fstab` file.
+Linodes come with swap memory enabled by default. [kubelets](https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet/) do not support swap memory and will not work if swap is active or even present in your `/etc/fstab` file.
 
 The `/etc/fstab` should look something like this:
 
