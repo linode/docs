@@ -257,7 +257,7 @@ example_user@localhost:~/Flask-on-Linode# gunicorn -w 3 flask_app:app
 {{< /output >}}
 
     {{< note respectIndent=false >}}
-You can specify the number of workers you want Gunicorn to use with the `--workers` flag. A good rule of thumb to determine [worker](http://docs.gunicorn.org/en/stable/design.html#server-model) count is to double the system's CPU cores and add 1. For a 1GB Linode (Nanode) with 1 CPU core you should use 3 workers.
+You can specify the number of workers you want Gunicorn to use with the `--workers` flag. A good rule of thumb to determine [worker](https://gunicorn.org/design/#server-model) count is to double the system's CPU cores and add 1. For a 1GB Linode (Nanode) with 1 CPU core you should use 3 workers.
 {{< /note >}}
 
 1. After running Gunicorn, the Flask application should be live and available over the internet. Open a web browser and enter the IP address of the Linode to access the application. If you used the example Flask blog application, you should see the following:
